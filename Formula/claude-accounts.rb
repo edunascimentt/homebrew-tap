@@ -1,8 +1,8 @@
 class ClaudeAccounts < Formula
   desc "Multiple Claude Code accounts from one terminal, with a usage-aware picker"
   homepage "https://github.com/edunascimentt/claude-accounts"
-  url "https://github.com/edunascimentt/claude-accounts/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "b1983ec287e144fda0dd3f5473c0ffd390c92672d1f9ba4dc21d00f56557a9e3"
+  url "https://github.com/edunascimentt/claude-accounts/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "308642e15c75752c24167d9af18fcecbd924f804b9743a934932ec6bd1204deb"
   license "MIT"
 
   depends_on "node"
