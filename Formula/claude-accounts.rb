@@ -3,8 +3,8 @@
 class ClaudeAccounts < Formula
   desc "Switch between Claude Code accounts in one terminal, with shared memory"
   homepage "https://github.com/edunascimentt/claude-accounts"
-  url "https://github.com/edunascimentt/claude-accounts/releases/download/v2.0.1/claude-accounts-2.0.1.tgz"
-  sha256 "79c5cc994e7d0714058802d8acc6f19b4f203a83dbaa0af1f9d410437cb36da3"
+  url "https://github.com/edunascimentt/claude-accounts/releases/download/v2.0.2/claude-accounts-2.0.2.tgz"
+  sha256 "631920416c23bfdfcd9c822a5b7649a21ee0c587ece4cf80ed868abce1e54e66"
   license "MIT"
 
   depends_on "node"
@@ -29,7 +29,7 @@ class ClaudeAccounts < Formula
       Then open a NEW terminal and run:
         claude              # the account picker
 
-      Later updates: brew upgrade claude-accounts   (or: claude-accounts update)
+      Later updates: claude-accounts update
     EOS
   end
 
