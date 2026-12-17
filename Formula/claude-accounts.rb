@@ -3,8 +3,8 @@
 class ClaudeAccounts < Formula
   desc "Switch between Claude Code accounts in one terminal, with shared memory"
   homepage "https://github.com/edunascimentt/claude-accounts"
-  url "https://github.com/edunascimentt/claude-accounts/releases/download/v2.0.2/claude-accounts-2.0.2.tgz"
-  sha256 "631920416c23bfdfcd9c822a5b7649a21ee0c587ece4cf80ed868abce1e54e66"
+  url "https://github.com/edunascimentt/claude-accounts/releases/download/v2.0.3/claude-accounts-2.0.3.tgz"
+  sha256 "0653a1cd2a5f7915aa55a9b6acb059d83c9c85af3dcf6134d0db54a52878360d"
   license "MIT"
 
   depends_on "node"
